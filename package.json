@@ -1,0 +1,20 @@
+{
+  "name": "zadanie_oop",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/alxlemesh/zadanie_oop#readme",
+  "bugs": {
+    "url": "https://github.com/alxlemesh/zadanie_oop/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alxlemesh/zadanie_oop.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "ZADANIE1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
