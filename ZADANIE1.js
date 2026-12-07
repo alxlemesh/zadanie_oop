@@ -15,6 +15,6 @@ rl.question("enter n: ", (input) => {
         bin += a.toString();
     }
 
-    console.log(bin.split("").reverse().join(""));
+    console.log(bin);
     rl.close();
 });
