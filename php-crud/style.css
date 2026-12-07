@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #222;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 6px 10px;
+    text-align: left;
+}
+
+th {
+    background: #eee;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 300px;
+    max-width: 100%;
+    padding: 4px;
+    font-size: 15px;
+}
+
+button {
+    font-size: 14px;
+}
+
+form.inline {
+    display: inline;
+    margin-left: 8px;
+}
+
+.errors {
+    color: #b00000;
+}
