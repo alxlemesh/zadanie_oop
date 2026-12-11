@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Samochody uczą się jeździć</title>
+</head>
+<body>
+<h1>Samochody uczą się jeździć</h1>
+<table border="1" cellpadding="5">
+<tr>
+<td><canvas id="track" width="900" height="600"></canvas></td>
+<td valign="top">
+<b>Pokolenie:</b> <span id="generation">1</span><br>
+<b>Żywe auta:</b> <span id="alive">0</span><br>
+<b>Najlepszy wynik:</b> <span id="best">0</span><br>
+<b>Rekord:</b> <span id="record">0</span><br>
+<b>Tryb:</b> <span id="mode">normalny</span>
+<hr>
+Mózg najlepszego auta:<br>
+<canvas id="brain" width="260" height="190"></canvas>
+<hr>
+<b>Sterowanie:</b><br>
+F - pauza<br>
+T - turbo (10x szybciej)<br>
+N - następne pokolenie<br>
+R - nauka od nowa
+</td>
+</tr>
+</table>
+<script src="cars.js"></script>
+</body>
+</html>
